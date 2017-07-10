@@ -40,8 +40,17 @@
   `$ npm install -g grunt-cli`
 
 
+## 10. http server install 
+  `$ npm install http-server -g`
 
 
 
+## 11. web server start
+   `$ http-server`
+  http://127.0.0.1:8080
+  http://10.211.55.2:8080
+  http://10.37.129.2:8080
 
+## 12. internet browser index.html call 
+    `http://127.0.0.1:8080`
 
