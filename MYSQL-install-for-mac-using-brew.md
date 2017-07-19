@@ -9,10 +9,15 @@
 * `export PATH=${PATH}:$MYSQL_HOME/bin`
 
 
+
+
 ## `$> source .profile`
 ## `$> env`
 
-## `$> mysql.server start`
+# start Server
+
+## `$> brew services start mysql` or `$> mysql.server start`
+
 ## `$> mysql -u root`
 
 # database create 
@@ -37,3 +42,6 @@
 
 ## `$> ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime`
 ## `$> ls -al | grep /etc/localtime`
+
+# shutdown server
+## `$> brew services stop mysql` or `mysql.server stop`
