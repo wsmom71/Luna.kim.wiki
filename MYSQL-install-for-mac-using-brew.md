@@ -36,4 +36,4 @@
 ### `mysql> select now();`
 
 ## `$> ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime`
-## `$> ls -al | grep /etc/locatime`
+## `$> ls -al | grep /etc/localtime`
