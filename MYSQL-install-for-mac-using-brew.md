@@ -1,47 +1,57 @@
 # Mysql install 
 
-## `$> brew update`
+`$> brew update`
 
-## `$> brew install mysql`
+`$> brew install mysql`
 
-## `$> vi .profile`
-* `export MYSQL_HOME=/usr/local/Cellar/mysql/5.7.18_1`
-* `export PATH=${PATH}:$MYSQL_HOME/bin`
+`$> vi .profile`
+`export MYSQL_HOME=/usr/local/Cellar/mysql/5.7.18_1`
+
+`export PATH=${PATH}:$MYSQL_HOME/bin`
 
 
+`$> source .profile`
 
-
-## `$> source .profile`
-## `$> env`
+`$> env`
 
 # start Server
 
-## `$> brew services start mysql` or `$> mysql.server start`
+`$> brew services start mysql` or `$> mysql.server start`
 
-## `$> mysql -u root`
+`$> mysql -u root`
 
 # database create 
-## `mysql> create database testdb;`
-## `mysql> show create database tested;`
+`mysql> create database testdb;`
+
+`mysql> show create database tested;`
 
 
 # Local connect user
-### `mysql> grant all privileges on testdb.* to dev@localhost identified by 'testdb1234!';`
+`mysql> grant all privileges on testdb.* to dev@localhost identified by 'testdb1234!';`
 
-## `$> mysql -u dev -p`
-### `pwd :` 
-### `show databases;`
+`$> mysql -u dev -p`
+ `pwd :` 
+ `mysql> show databases;`
 
 
 # Remote connect user
-### `mysql> grant all privileges on testdb.* to dev@'%' identified by 'testdb1234';`
+ `mysql> grant all privileges on testdb.* to dev@'%' identified by 'testdb1234';`
 
 # time setting
-## `$> mysql -uroot`
-### `mysql> select now();`
 
-## `$> ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime`
-## `$> ls -al | grep /etc/localtime`
+`$> mysql -uroot`
+
+`mysql> select now();`
+
+
+`$> ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime`
+
+`$> ls -al | grep /etc/localtime`
 
 # shutdown server
-## `$> brew services stop mysql` or `mysql.server stop`
+`$> brew services stop mysql` or `mysql.server stop`
+
+
+# mysql workbanch install 
+
+`https://dev.mysql.com/downloads/workbench/`
