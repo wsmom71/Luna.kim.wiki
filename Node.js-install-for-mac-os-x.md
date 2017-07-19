@@ -1,5 +1,3 @@
-# Node.js install for mac os x 
-
 ## 1. node, node_modules delete
 
 * `ls -l /usr/local/lib/node*`
