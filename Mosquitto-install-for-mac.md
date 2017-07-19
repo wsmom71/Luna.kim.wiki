@@ -16,6 +16,7 @@
 
 # mosquitto test 
 
-mosquitto_sub -h localhost -t /mytopic/1
-mosquitto_pub -h localhost -t /mytopic/1 -m "Hello MQTT test"
+`$> mosquitto_sub -h localhost -t /mytopic/1`
+
+`$> mosquitto_pub -h localhost -t /mytopic/1 -m "Hello MQTT test"`
 
