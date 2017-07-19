@@ -12,9 +12,11 @@
 # configuration 
 
 `$> vi conf.json`
+ 
+   `root passwd setting`
 
 # mobius server start
 
-`$> `
+`$> node mobius.js`
 
 
