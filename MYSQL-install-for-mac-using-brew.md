@@ -51,6 +51,9 @@
 # shutdown server
 `$> brew services stop mysql` or `mysql.server stop`
 
+# root ./mysql_secure_installation
+`$> ./mysql_secure_installation`
+
 
 # mysql workbanch install 
 
