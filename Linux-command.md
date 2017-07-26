@@ -1,9 +1,12 @@
 # apt-get install 
-`apt-get install pakage`
+`sudo apt-get install pakage`
 
 # check apt 
-`apt-cache search "^r-.*" | sort`
+`sudo apt-cache search "^r-.*" | sort`
+`sudo apt-cache rdepends e-base-core`
+
 
 # dpkg with deb
 `sudo dpkg -i abcd.deb`
+
 
