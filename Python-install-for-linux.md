@@ -18,12 +18,10 @@
 
  `sudo pip install scipy`
 
- `sudo apt-get install libpng-dev`
+    `sudo apt-get install libpng-dev`
 
     `sudo apt-get install libfreetype6-dev`
-
     `sudo apt-get install libjpeg8-dev`
-
     `sudo pip install matplotlib`
 
     `sudo pip install "ipython[notebook]"`
