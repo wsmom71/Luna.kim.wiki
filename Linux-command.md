@@ -9,4 +9,7 @@
 # dpkg with deb
 `sudo dpkg -i abcd.deb`
 
+# gpu check 
+`lspci | grep VGA`
+
 
