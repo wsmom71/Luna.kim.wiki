@@ -70,6 +70,32 @@ $ cd
 
 $ ssh-keygen -t dsa
 
+ksh@ksh-550P5C-550P7C:/$ sudo ssh-keygen -t dsa -P ""
+
+[sudo] ksh의 암호: 
+Generating public/private dsa key pair.
+Enter file in which to save the key (/root/.ssh/id_dsa): 
+Created directory '/root/.ssh'.
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /root/.ssh/id_dsa.
+Your public key has been saved in /root/.ssh/id_dsa.pub.
+The key fingerprint is:
+SHA256:8AmVdjYeJBTSgcXRsw41MTx86yersnz9xM6XBxjkjuQ root@ksh-550P5C-550P7C
+The key's randomart image is:
++---[DSA 1024]----+
+|      .*OX+.     |
+|      .o=.&.o    |
+|      o. = @ .   |
+|       +..+ +    |
+|        S= + o   |
+|          E =.o  |
+|           . +o..|
+|       .. . o+ .o|
+|        o+.. .+..|
++----[SHA256]-----+
+
+
 $ cd .ssh
 
 $ cat id_dsa.pub >> authorized_keys
