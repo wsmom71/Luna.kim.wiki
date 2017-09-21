@@ -76,18 +76,46 @@ $ mkdir $NUTCH_HOME/urls
 
 $ cd $NUTCH_HOME/urls
 
-$ cat >> seed.txt
+$ vi seed.txt
 
 http://nutch.apache.org/
 
-Ctrl + c
 
 
 6. 크롤링을 실행합니다.
+$ crawl ../urls/seed.txt Test 1
+
+7. nutch segment 
+
+$ nutch readseg -dump ./Test/segments/* dump_file -nofetch -nogenerate -noparse -noparsedata -nocoutent
+
+8. 확인 
+
+$ nutch readdb Test/crawldb/ -stats
+
+CrawlDb statistics start: Test/crawldb/
+Statistics for CrawlDb: Test/crawldb/
+TOTAL urls:	8
+shortest fetch interval:	30 days, 00:00:00
+avg fetch interval:	30 days, 00:00:00
+longest fetch interval:	30 days, 00:00:00
+earliest fetch time:	Thu Sep 21 10:58:00 KST 2017
+avg of fetch times:	Mon Sep 25 04:58:00 KST 2017
+latest fetch time:	Sat Oct 21 10:58:00 KST 2017
+retry 0:	8
+min score:	0.027
+avg score:	0.249875
+max score:	1.54
+status 1 (db_unfetched):	7
+status 2 (db_fetched):	1
+CrawlDb statistics: done
+
+
+9. nutch & crawl
 
 - $ bin/nutch crawl <url디렉토리> -dir <결과가 저장될 경로> -depth <대상페이지로부터 연결될 링크의 깊이> -topN <각 Depth에서 검색될 페이지의 최대 수>
 
-- 시간이 좀 걸립니다.
+
 
 $ cd $NUTCH_HOME
 
@@ -100,6 +128,3 @@ $ bin/nutch crawl urls -dir crawl -depth 3 -topN 5
 $ cd $NUTCH_HOME
 
 $ bin/nutch readdb crawl/crawldb - stats
-
-
-출처: http://whybk.tistory.com/4 [궁금해 하지 말자]
