@@ -111,20 +111,14 @@ status 2 (db_fetched):	1
 CrawlDb statistics: done
 
 
-9. nutch & crawl
+10. crawling data hadoop 에 넣기
 
-- $ bin/nutch crawl <url디렉토리> -dir <결과가 저장될 경로> -depth <대상페이지로부터 연결될 링크의 깊이> -topN <각 Depth에서 검색될 페이지의 최대 수>
+hadoop fs -put ./bin/dump_file/dump Test/
 
-
-
-$ cd $NUTCH_HOME
-
-$ bin/nutch crawl urls -dir crawl -depth 3 -topN 5
+확인 
+hadoop fs -cat Test1/part-r-00000
 
 
 
-7. 결과를 확인합니다.
 
-$ cd $NUTCH_HOME
 
-$ bin/nutch readdb crawl/crawldb - stats
